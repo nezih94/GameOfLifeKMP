@@ -1,0 +1,2 @@
+headers = bridge.h
+package = com.nezih.kmpgameoflife.cinterop
